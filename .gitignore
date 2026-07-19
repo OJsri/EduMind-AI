@@ -1,0 +1,20 @@
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets
+backend/.env
+
+# Runtime artifacts
+backend/media/
+*.log
+
+# Node (frontend, Phase 6+)
+frontend/node_modules/
+frontend/.next/
+
+# OS
+.DS_Store
+Thumbs.db
